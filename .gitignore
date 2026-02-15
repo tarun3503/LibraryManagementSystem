@@ -1,0 +1,11 @@
+## Ignore Visual Studio temporary files, build results, and
+## packages directory
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.db
+*.log
+.vs/
+*.DotSettings.user
